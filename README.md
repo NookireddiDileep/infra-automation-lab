@@ -5,6 +5,7 @@ Hands-on automation for enterprise Linux, OpenShift/Kubernetes and (later) GPU/A
 
 > Built by a senior RHEL/infra engineer (13+ yrs: enterprise private cloud, HPC, DR) moving into platform engineering on OpenShift.
 > Part of [Project AROHAN AI](https://github.com/NookireddiDileep/project-arohan-ai), my long-term hands-on learning track toward AI infrastructure.
+> 🧭 **Where this fits:** automation across all six layers of my [platform skill stack, from Linux internals to AI infrastructure](https://github.com/NookireddiDileep/NookireddiDileep#the-roadmap-behind-every-repo).
 
 ---
 

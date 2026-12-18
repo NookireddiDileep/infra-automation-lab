@@ -24,6 +24,17 @@ See **[ROADMAP.md](ROADMAP.md)** for the week-by-week plan and the exit criteria
 
 ---
 
+## Learning tracks: from layman to expert
+
+Each tool has its own track of articles (theory + hands-on labs + real production scenarios), level by level from **L0 layman** to **L5 expert**, tied to my path from Linux ops → OpenShift platform → AI infrastructure.
+
+| Track | Levels | Index |
+|---|---|---|
+| Bash | L0–L5 · 16 articles | [01-bash/README.md](01-bash/README.md) |
+| Ansible | L0–L5 · planned | [02-ansible/README.md](02-ansible/README.md) |
+| Python | L0–L5 · planned | [03-python/README.md](03-python/README.md) |
+| Go | L0–L5 · planned | [04-go/README.md](04-go/README.md) |
+
 ## Repo layout
 
 ```

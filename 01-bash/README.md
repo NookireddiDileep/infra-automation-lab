@@ -20,21 +20,21 @@ One article per topic, in the same style as my core-engineering series: **plain 
 | ID | Level | Article | Status |
 |---|---|---|---|
 | [BASH-001](track/BASH-001-what-a-shell-is-and-how-a-command-runs.md) | L0 | What a shell is and how a command runs | ✍️ draft |
-| BASH-002 | L0 | Files, paths, permissions, redirection and pipes | ⬜ |
-| BASH-003 | L1 | Variables, quoting and the order of expansions | ⬜ |
-| BASH-004 | L1 | Conditions and tests: exit status, `[[ ]]`, `&&` and `\|\|` | ⬜ |
-| BASH-005 | L1 | Loops and reading input safely (`while IFS= read -r`) | ⬜ |
-| BASH-006 | L1 | Arguments, functions and `getopts` | ⬜ |
-| BASH-007 | L2 | `grep`, `sed`, `awk` for logs | ⬜ |
-| BASH-008 | L2 | `find`, `xargs`, `sort`/`uniq`/`cut` and `jq` for `oc -o json` | ⬜ |
-| BASH-009 | L3 | Strict mode, traps and error handling (and where `set -e` lies) | ⬜ |
-| BASH-010 | L3 | Logging, locking (`flock`), idempotency, dry-run and config files | ⬜ |
-| BASH-011 | L3 | Running unattended: cron vs systemd timers | ⬜ |
-| BASH-012 | L3 | Quality: shellcheck, bats tests, CI | ⬜ |
-| BASH-013 | L4 | Bash for OpenShift: `oc` + `jq` triage and pre/post-check gates | ⬜ |
-| BASH-014 | L4 | Fleet operations: parallel SSH, timeouts, retries, safe patch orchestration | ⬜ |
-| BASH-015 | L5 | Bash internals: subshells, file descriptors, signals, process substitution, performance | ⬜ |
-| BASH-016 | L5 | GPU / AI node scripting: `nvidia-smi` queries, node readiness checks | ⬜ |
+| [BASH-002](track/BASH-002-files-paths-permissions-redirection-pipes.md) | L0 | Files, paths, permissions, redirection and pipes | ✍️ draft |
+| [BASH-003](track/BASH-003-variables-quoting-expansions.md) | L1 | Variables, quoting and the order of expansions | ✍️ draft |
+| [BASH-004](track/BASH-004-conditions-and-tests.md) | L1 | Conditions and tests: exit status, `[[ ]]`, `&&` and `\|\|` | ✍️ draft |
+| [BASH-005](track/BASH-005-loops-and-reading-input.md) | L1 | Loops and reading input safely (`while IFS= read -r`) | ✍️ draft |
+| [BASH-006](track/BASH-006-arguments-functions-getopts.md) | L1 | Arguments, functions and `getopts` | ✍️ draft |
+| [BASH-007](track/BASH-007-grep-sed-awk-for-logs.md) | L2 | `grep`, `sed`, `awk` for logs | ✍️ draft |
+| [BASH-008](track/BASH-008-find-xargs-sort-jq.md) | L2 | `find`, `xargs`, `sort`/`uniq`/`cut` and `jq` for `oc -o json` | ✍️ draft |
+| [BASH-009](track/BASH-009-strict-mode-traps-error-handling.md) | L3 | Strict mode, traps and error handling (and where `set -e` lies) | ✍️ draft |
+| [BASH-010](track/BASH-010-logging-locking-idempotency.md) | L3 | Logging, locking (`flock`), idempotency, dry-run and config files | ✍️ draft |
+| [BASH-011](track/BASH-011-cron-vs-systemd-timers.md) | L3 | Running unattended: cron vs systemd timers | ✍️ draft |
+| [BASH-012](track/BASH-012-shellcheck-bats-ci.md) | L3 | Quality: shellcheck, bats tests, CI | ✍️ draft |
+| [BASH-013](track/BASH-013-bash-for-openshift.md) | L4 | Bash for OpenShift: `oc` + `jq` triage and pre/post-check gates | ✍️ draft |
+| [BASH-014](track/BASH-014-fleet-operations.md) | L4 | Fleet operations: parallel SSH, timeouts, retries, safe patch orchestration | ✍️ draft |
+| [BASH-015](track/BASH-015-bash-internals.md) | L5 | Bash internals: subshells, file descriptors, signals, process substitution, performance | ✍️ draft |
+| [BASH-016](track/BASH-016-gpu-ai-node-scripting.md) | L5 | GPU / AI node scripting: `nvidia-smi` queries, node readiness checks | ✍️ draft |
 
 **Capstone:** `ocp-health` (see [ROADMAP](../ROADMAP.md#capstones-one-per-phase-in-capstones)).
 

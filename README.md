@@ -31,9 +31,9 @@ Each tool has its own track of articles (theory + hands-on labs + real productio
 | Track | Levels | Index |
 |---|---|---|
 | Bash | L0–L5 · 16 articles | [01-bash/README.md](01-bash/README.md) |
-| Ansible | L0–L5 · planned | [02-ansible/README.md](02-ansible/README.md) |
-| Python | L0–L5 · planned | [03-python/README.md](03-python/README.md) |
-| Go | L0–L5 · planned | [04-go/README.md](04-go/README.md) |
+| Ansible | L0–L5 · 14 articles | [02-ansible/README.md](02-ansible/README.md) |
+| Python | L0–L5 · 13 articles | [03-python/README.md](03-python/README.md) |
+| Go | L0–L5 · 12 articles | [04-go/README.md](04-go/README.md) |
 
 ## Repo layout
 
